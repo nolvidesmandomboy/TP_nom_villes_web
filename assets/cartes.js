@@ -21,3 +21,14 @@ let geojson = {
   
 L.geoJSON(geojson).addTo(map);
 let markers = L.geoJSON().addTo(map)
+
+Vue.createApp({
+    data() {
+      return {
+        texteUtilisateur: "",
+      };
+    },
+    methods:{
+      }
+  })
+  

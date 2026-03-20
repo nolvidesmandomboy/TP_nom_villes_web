@@ -16,6 +16,8 @@
      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
      crossorigin=""></script>
 
+     <script src="https://cdn.jsdelivr.net/npm/vue"></script>
+
 </head>
 <body>
 
