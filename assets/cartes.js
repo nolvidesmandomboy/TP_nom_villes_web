@@ -28,6 +28,11 @@ Vue.createApp({
                     console.log(villes);
 
                     markers.clearLayers()
+
+                    if (villes.length === 0) {
+                        alert('Aucune ville trouvée !');
+                        return;
+                    }
                     
                     for (let i = 0; i < villes.length; i++) {
                         let ville = villes[i];
