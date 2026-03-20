@@ -25,7 +25,6 @@ Vue.createApp({
                     return reponse.json();
                 })
                 .then(function(villes) {
-                    console.log(villes);
 
                     markers.clearLayers()
 
