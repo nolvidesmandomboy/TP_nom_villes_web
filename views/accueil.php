@@ -20,28 +20,30 @@
 
 </head>
 <body>
+    <div id="app">
+        <div id="entete">
+                <form class="d-flex" action="">
+                    <input class="form-control form-control-lg" 
+                    type="text" 
+                    placeholder="Ecrivez un truc..." 
+                    aria-label=".form-control-lg example" >
+                    <button class="btn btn-primary">Go</button>
+                </form>
 
-    <div id="entete">
-        <form class="d-flex" action="">
-            <input class="form-control form-control-lg" 
-            type="text" 
-            placeholder="Ecrivez un truc..." 
-            aria-label=".form-control-lg example" >
-            <button class="btn btn-primary">Go</button>
-        </form>
+                <div class="input-group mb-3">
+                    <label class="input-group-text" for="inputGroupSelect01">Flitres</label>
+                    <select class="form-select" id="inputGroupSelect01" v-model="filtre">
+                        <option selected>Pas de filtre</option>
+                        <option value="1">Commence par ...</option>
+                        <option value="2">Se termine par ...</option>
+                        <option value="3">Contient...</option>
+                    </select>
+                </div>
+            </div>
 
-        <div class="input-group mb-3">
-            <label class="input-group-text" for="inputGroupSelect01">Flitres</label>
-            <select class="form-select" id="inputGroupSelect01">
-                <option selected>Pas de filtre</option>
-                <option value="1">Commence par ...</option>
-                <option value="2">Se termine par ...</option>
-                <option value="3">Contient...</option>
-            </select>
-        </div>
+            <div id="map"></div>
     </div>
-
-    <div id="map"></div>
+    
 
 <script src="assets/cartes.js"></script>
 </body>
