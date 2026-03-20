@@ -40,8 +40,8 @@ Flight::route('/villes', function() {
         }
 
         $textederequete = mysqli_real_escape_string($link, $textederequete);
-        $sql = "SELECT nom, insee, ST_X(ST_Centroid(geometry)) AS lon, 
-        ST_Y(ST_Centroid(geometry)) AS lat FROM geobase.communes WHERE nom LIKE '$textederequete' LIMIT 10";
+        $sql = "SELECT nom, insee, ST_X(ST_GeomFromText(ST_AsText(ST_Centroid(geometry)),4326)) AS lon, 
+        ST_Y(ST_GeomFromText(ST_AsText(ST_Centroid(geometry)),4326)) AS lat FROM geobase.communes WHERE nom LIKE '$textederequete' LIMIT 10";
         $requete = mysqli_query($link, $sql);
         foreach ($requete as $ville) { 
             $data[]=$ville;
