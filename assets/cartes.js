@@ -5,21 +5,6 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a>'
 }).addTo(map);
 
-let geojson = {
-    "type": "FeatureCollection",
-    "features": [
-      {
-        "type": "Feature",
-        "properties": {},
-        "geometry": {
-          "coordinates": NewPolygons,
-          "type": "MultiPolygon"
-        }
-      }
-    ]
-  };
-  
-L.geoJSON(geojson).addTo(map);
 let markers = L.geoJSON().addTo(map)
 
 Vue.createApp({
