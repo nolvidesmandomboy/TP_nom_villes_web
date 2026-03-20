@@ -40,6 +40,13 @@
                         <option value="3">Contient...</option>
                     </select>
                 </div>
+
+                <div class="mt-2">
+                    <button class="btn btn-secondary" >Commence par K</button>
+                    <button class="btn btn-secondary" >Finit par ac</button>
+                    <button class="btn btn-secondary" >Contient saint</button>
+                </div>
+
             </div>
     </div>
     
