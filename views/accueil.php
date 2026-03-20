@@ -27,6 +27,16 @@
             aria-label=".form-control-lg example" >
             <button class="btn btn-primary">Go</button>
         </form>
+
+        <div class="input-group mb-3">
+            <label class="input-group-text" for="inputGroupSelect01">Flitres</label>
+            <select class="form-select" id="inputGroupSelect01">
+                <option selected>Pas de filtre</option>
+                <option value="1">commence par ...</option>
+                <option value="2">Se Termine par ...</option>
+                <option value="3">Contient...</option>
+            </select>
+        </div>
     </div>
 
     <div id="map"></div>
