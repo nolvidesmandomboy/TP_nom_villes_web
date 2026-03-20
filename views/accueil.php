@@ -26,6 +26,7 @@
                     <input class="form-control form-control-lg" 
                     type="text" 
                     placeholder="Ecrivez un truc..." 
+                    v-model="texteUtilisateur"
                     aria-label=".form-control-lg example" >
                     <button class="btn btn-primary">Go</button>
                 </form>
