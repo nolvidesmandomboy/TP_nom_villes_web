@@ -22,7 +22,7 @@
 <body>
     <div id="app">
         <div id="entete">
-                <form class="d-flex" action="">
+                <form class="d-flex" action="" @submit.prevent="rechercher">
                     <input class="form-control form-control-lg" 
                     type="text" 
                     placeholder="Ecrivez un truc..." 
@@ -32,7 +32,7 @@
 
                 <div class="input-group mb-3">
                     <label class="input-group-text" for="inputGroupSelect01">Flitres</label>
-                    <select class="form-select" id="inputGroupSelect01" v-model="filtre">
+                    <select class="form-select" id="inputGroupSelect01" v-model="filtre" @change="rechercher">>
                         <option selected>Pas de filtre</option>
                         <option value="1">Commence par ...</option>
                         <option value="2">Se termine par ...</option>
@@ -40,10 +40,9 @@
                     </select>
                 </div>
             </div>
-
-            <div id="map"></div>
     </div>
     
+    <div id="map"></div>
 
 <script src="assets/cartes.js"></script>
 </body>
