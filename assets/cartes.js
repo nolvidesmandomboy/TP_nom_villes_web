@@ -30,6 +30,20 @@ Vue.createApp({
       };
     },
     methods:{
-      }
-  })
+        rechercher() {
+            if (this.texteUtilisateur === '') return;
+    
+            let params = 'recherche=' + this.texteUtilisateur + '&filtre=' + this.filtre;
+    
+            fetch('/villes?' + params)
+                .then(function(reponse) {
+                    return reponse.json();
+                })
+                .then(function(villes) {
+                    console.log(villes);
+                    // TODO : afficher les villes
+                });
+        }
+    }
+  }).mount('#app');
   
