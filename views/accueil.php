@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="assets\styles_.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
-    <div id="map"></div>
     <!-- Leaflet -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
@@ -18,11 +18,18 @@
 
 </head>
 <body>
-    <?php
 
-    echo "hello word";
+    <div id="entete">
+        <form action="">
+            <input class="form-control form-control-lg" 
+            type="text" 
+            placeholder="Ecrivez un truc..." 
+            aria-label=".form-control-lg example" >
+            <button class="btn btn-primary">Go</button>
+        </form>
+    </div>
 
-    ?>
+    <div id="map"></div>
 
 <script src="assets/cartes.js"></script>
 </body>
