@@ -31,7 +31,7 @@ Vue.createApp({
                     
                     for (let i = 0; i < villes.length; i++) {
                         let ville = villes[i];
-                        L.marker([ville.lat, ville.lon]).addTo(markers);
+                        L.marker([ville.lat, ville.lon]).bindPopup(ville.nom + '<br>' + ville.insee).addTo(markers);
                     }
                     let bound = markers.getBounds()
                     map.fitBounds(bound)
