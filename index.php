@@ -12,5 +12,11 @@ Flight::route('/', function() {
     Flight::render('accueil');
 });
 
+$link = mysqli_connect('localhost', 'root', 'root', 'geobase', 3306);
+mysqli_set_charset($link, "utf8");
+// stocker une variable globale
+Flight::set('geobase', $link);
+// récupérer la variable
+
 
 Flight::start();
