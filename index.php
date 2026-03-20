@@ -18,5 +18,21 @@ mysqli_set_charset($link, "utf8");
 Flight::set('geobase', $link);
 // récupérer la variable
 
+Flight::route('/villes', function() {
+    $recherche = $_GET['recherche'];
+    $link = Flight::get('geobase');
+    $data = [];
+    if ($recherche != '') {
+        $sql = "SELECT nom, insee FROM geobase.communes WHERE nom LIKE '$recherche%' LIMIT 10";
+        $requete = mysqli_query($link, $sql);
+
+        foreach ($requete as $ville) { 
+            $data[]=$ville;
+        }
+    }
+    
+    Flight::json($data);
+});
+
 
 Flight::start();
