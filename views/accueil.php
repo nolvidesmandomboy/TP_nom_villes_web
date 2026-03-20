@@ -20,7 +20,7 @@
 <body>
 
     <div id="entete">
-        <form action="">
+        <form class="d-flex" action="">
             <input class="form-control form-control-lg" 
             type="text" 
             placeholder="Ecrivez un truc..." 
