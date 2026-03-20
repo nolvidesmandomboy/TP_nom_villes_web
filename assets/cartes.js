@@ -26,7 +26,10 @@ Vue.createApp({
                 })
                 .then(function(villes) {
                     console.log(villes);
-                    // TODO : afficher les villes
+                    markers.clearLayers()
+                    markers.addData(villes)
+                    let bound = markers.getBounds()
+                    map.fitBounds(bound)
                 });
         }
     }
