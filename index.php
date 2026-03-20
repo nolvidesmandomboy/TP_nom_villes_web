@@ -25,7 +25,6 @@ Flight::route('/villes', function() {
     if ($recherche != '') {
         $sql = "SELECT nom, insee FROM geobase.communes WHERE nom LIKE '$recherche%' LIMIT 10";
         $requete = mysqli_query($link, $sql);
-
         foreach ($requete as $ville) { 
             $data[]=$ville;
         }
