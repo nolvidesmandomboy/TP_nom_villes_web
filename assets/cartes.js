@@ -26,8 +26,13 @@ Vue.createApp({
                 })
                 .then(function(villes) {
                     console.log(villes);
+
                     markers.clearLayers()
-                    markers.addData(villes)
+                    
+                    for (let i = 0; i < villes.length; i++) {
+                        let ville = villes[i];
+                        L.marker([ville.lat, ville.lng]).addTo(markers);
+                    }
                     let bound = markers.getBounds()
                     map.fitBounds(bound)
                 });
