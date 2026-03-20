@@ -21,8 +21,25 @@ Flight::set('geobase', $link);
 Flight::route('/villes', function() {
     $recherche = $_GET['recherche'];
     $link = Flight::get('geobase');
+    if (isset($_GET['filtre'])) {
+        $filtre = $_GET['filtre'];
+    } else {
+        $filtre = '0';
+    };
     $data = [];
     if ($recherche != '') {
+
+        if ($filtre === '1') {
+            $textederequete = $recherche . '%';        
+        } elseif ($filtre === '2') {
+            $textederequete = '%' . $recherche;        
+        } elseif ($filtre === '3') {
+            $textederequete = '%' . $recherche . '%';  
+        } else {
+            $textederequete = $recherche . '%';        
+        }
+
+
         $sql = "SELECT nom, insee FROM geobase.communes WHERE nom LIKE '$recherche%' LIMIT 10";
         $requete = mysqli_query($link, $sql);
         foreach ($requete as $ville) { 
