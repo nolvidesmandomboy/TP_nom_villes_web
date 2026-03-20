@@ -26,6 +26,7 @@ Vue.createApp({
     data() {
       return {
         texteUtilisateur: "",
+        filtre: "0"
       };
     },
     methods:{
