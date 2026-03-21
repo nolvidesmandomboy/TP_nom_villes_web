@@ -45,7 +45,7 @@
                     <button class="btn btn-secondary" @click="rechercheRapide('K', '1')" >Commence par K</button>
                     <button id = "choix3" class="btn btn-secondary" @click="rechercheRapide('ac', '2')" >Finit par ac</button>
                     <button id = "choix3" class="btn btn-secondary" @click="rechercheRapide('saint', '3')" >Contient saint</button>
-                    <button class="btn btn-warning">Barycentre</button>
+                    <button id = "choix3" class="btn btn-warning">Barycentre</button>
                 </div>
 
             </div>

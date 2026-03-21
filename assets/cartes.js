@@ -1,5 +1,6 @@
 let map
 let markers
+let dernieresVilles = [];  
 
 Vue.createApp({
     data() {
@@ -32,6 +33,8 @@ Vue.createApp({
 
                     markers.clearLayers()
 
+                    dernieresVilles = villes
+
                     if (villes.length === 0) {
                         alert('Aucune ville trouvée !');
                         return;
@@ -57,6 +60,9 @@ Vue.createApp({
                 })
                 .then(function(villes) {
                     markers.clearLayers();
+
+                    dernieresVilles = villes;
+
                     if (villes.length === 0) {
                         alert('Aucune ville trouvée !');
                         return;
