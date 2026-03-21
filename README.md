@@ -28,7 +28,7 @@ Lorsqu'on ne choisis pas de filtres, le filtre par défaut est tout de même "co
 - Noms contenant Saint
 
 ## Barycentre 
-Une fonctionnalité supplémentaire est également présente à gauche de ces options, le "Barycentre", elle permet de mesurer le barycentre des villes choisis. 
+Une fonctionnalité supplémentaire est également présente à droite de ces options, le "Barycentre", elle permet de mesurer le barycentre des villes choisis. 
 
 Comment ça fonctionne :
 
