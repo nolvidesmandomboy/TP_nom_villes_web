@@ -40,6 +40,11 @@ Vue.createApp({
                     let bound = markers.getBounds()
                     map.fitBounds(bound)
                 });
+        },
+        rechercheRapide(texte, filtre) {
+            this.texteUtilisateur = texte;
+            this.filtre = filtre;
+            this.rechercher();
         }
     }
   }).mount('#app');
