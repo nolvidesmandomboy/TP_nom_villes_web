@@ -32,7 +32,7 @@ Une fonctionnalité supplémentaire est également présente à droite de ces op
 
 Comment ça fonctionne :
 
-- On additionne toutes les latitudes des communes affichées, puis on divise par le nombre de communes — on obtient la latitude moyenne
+- On additionne toutes les latitudes des communes affichées, puis on divise par le nombre de communes, on obtient la latitude moyenne
 - On fait la même chose avec les longitudes
 - Un marqueur est placé à ce point central avec une popup indiquant le nombre de communes utilisées pour le calcul
 
