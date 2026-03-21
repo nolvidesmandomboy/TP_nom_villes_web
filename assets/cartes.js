@@ -44,8 +44,27 @@ Vue.createApp({
         rechercheRapide(texte, filtre) {
             this.texteUtilisateur = texte;
             this.filtre = filtre;
-            this.rechercher();
-        }
+            
+            let params = 'recherche=' + texte + '&filtre=' + filtre;
+
+            fetch('/villes?' + params)
+                .then(function(reponse) {
+                    return reponse.json();
+                })
+                .then(function(villes) {
+                    markers.clearLayers();
+                    if (villes.length === 0) {
+                        alert('Aucune ville trouvée !');
+                        return;
+                    }
+                    for (let i = 0; i < villes.length; i++) {
+                        let ville = villes[i];
+                        L.marker([ville.lat, ville.lon]).bindPopup(ville.nom + '<br>' + ville.insee).addTo(markers);
+                    }
+                    let bound = markers.getBounds();
+                    map.fitBounds(bound);
+                });
+            }
     }
   }).mount('#app');
   
