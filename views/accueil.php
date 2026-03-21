@@ -33,7 +33,7 @@
 
                 <div class="input-group mb-3">
                     <label class="input-group-text" for="inputGroupSelect01">Flitres</label>
-                    <select class="form-select" id="inputGroupSelect01" v-model="filtre" @change="rechercher">>
+                    <select class="form-select" id="inputGroupSelect01" v-model="filtre" @change="rechercher">
                         <option selected>Pas de filtre</option>
                         <option value="1">Commence par ...</option>
                         <option value="2">Se termine par ...</option>
@@ -50,7 +50,7 @@
             </div>
 
             <div id="map"></div>
-            
+
     </div>
     
 
