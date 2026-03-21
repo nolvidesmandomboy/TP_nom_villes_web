@@ -42,9 +42,10 @@
                 </div>
 
                 <div class="mt-2">
-                    <button class="btn btn-secondary" @click="rechercheRapide('K', '1')" >Commence par K</button>
-                    <button id = "choix3" class="btn btn-secondary" @click="rechercheRapide('ac', '2')" >Finit par ac</button>
-                    <button id = "choix3" class="btn btn-secondary" @click="rechercheRapide('saint', '3')" >Contient saint</button>
+                    <button class="btn btn-secondary" @click="rechercheRapide('K', '1')" >Noms
+                    commençants par K</button>
+                    <button id = "choix3" class="btn btn-secondary" @click="rechercheRapide('ac', '2')" >Noms finissants par ac</button>
+                    <button id = "choix3" class="btn btn-secondary" @click="rechercheRapide('saint', '3')" >Noms contenant saint</button>
                     <button id = "choix3" @click="afficherBarycentre()" class="btn btn-warning">Barycentre</button>
                 </div>
 
