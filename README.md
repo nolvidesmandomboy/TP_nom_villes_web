@@ -1,6 +1,6 @@
-## Localisation des villes de France par nom
+# Localisation des villes de France par nom
 
-# Description
+## Description
 
 Ce projet est un site permettant de localiser les villes de France par des caractères dans leurs noms. Il permet de rechercher des communes françaises à partir de leur nom, en appliquant différents filtres, et d'afficher les résultats sous forme de marqueurs sur une carte OpenStreetMap.
 
@@ -12,7 +12,7 @@ L'application utilise :
 - Vue.js pour la gestion de l'interface
 - Bootstrap pour le style
 
-# Fonctionnalités 
+## Fonctionnalités 
 
 Le projet est composé de 3 filtres : 
 
@@ -27,7 +27,7 @@ Lorsqu'on ne choisis pas de filtres, le filtre par défaut est tout de même "co
 - Noms finissants par ac
 - Noms contenant Saint
 
-# BArycentre 
+## Barycentre 
 Une fonctionnalité supplémentaire est également présente à gauche de ces options, le "Barycentre", elle permet de mesurer le barycentre des villes choisis. 
 
 Comment ça fonctionne :
