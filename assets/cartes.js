@@ -74,6 +74,29 @@ Vue.createApp({
                     let bound = markers.getBounds();
                     map.fitBounds(bound);
                 });
+            },
+            afficherBarycentre() {
+                if (dernieresVilles.length === 0) {
+                    alert('Aucune ville trouvée, lancez dabord une recherche !');
+                    return;
+                }
+            
+                let totalLat = 0;
+                let totalLon = 0;
+            
+                for (let i = 0; i < dernieresVilles.length; i++) {
+                    totalLat = totalLat + (dernieresVilles[i].lat * 1);
+                    totalLon = totalLon + (dernieresVilles[i].lon * 1);
+                }
+            
+                let moyLat = totalLat / dernieresVilles.length;
+                let moyLon = totalLon / dernieresVilles.length;
+            
+                L.marker([moyLat, moyLon])
+                    .bindPopup('Barycentre des ' + dernieresVilles.length + ' villes')
+                    .addTo(markers);
+            
+                map.setView([moyLat, moyLon], 6);
             }
     }
   }).mount('#app');
