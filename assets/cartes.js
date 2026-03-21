@@ -96,7 +96,7 @@ Vue.createApp({
                     .bindPopup('Barycentre des ' + dernieresVilles.length + ' villes')
                     .addTo(markers);
             
-                map.setView([moyLat, moyLon], 6);
+                map.setView([moyLat, moyLon], 8);
             }
     }
   }).mount('#app');
