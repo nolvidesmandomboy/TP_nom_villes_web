@@ -48,9 +48,11 @@
                 </div>
 
             </div>
+
+            <div id="map"></div>
+            
     </div>
     
-    <div id="map"></div>
 
 <script src="assets/cartes.js"></script>
 </body>
